@@ -6,7 +6,24 @@
     <description>Recent content in Posts on Fil Bezerianos - Product and Technology Director</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://filbezerianos.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://filbezerianos.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Scales What You Can Verify</title>
+      <link>https://filbezerianos.com/posts/2026/ai-scales-what-you-can-verify/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://filbezerianos.com/posts/2026/ai-scales-what-you-can-verify/</guid>
+      <description>&lt;p&gt;Prefer listening over reading? 🎧 
+&lt;a href=&#34;https://open.spotify.com/episode/5OcatPGx7bwTetHZbxrhBO?si=r8CZme3mSGi3xi6NwZaStw&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Brief (01:31 min)&lt;/a&gt; for the key ideas, or 
+&lt;a href=&#34;https://open.spotify.com/episode/1HsJ4ED9GTHmfDVHUBJ8Rs?si=F5Bcozk6SxG5q2k8T7LIeg&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Deep-dive (09:38 min)&lt;/a&gt; for the full discussion. (AI-Generated Audio Versions)&lt;/p&gt;
+&lt;!-- end-chunk --&gt;
+&lt;!-- begin-chunk data-anchor=&#34;ai-scales-what-you-can-verify&#34; --&gt;
+
+&lt;h1&gt;AI Scales What You Can Verify&lt;/h1&gt;
+
+&lt;p&gt;When people explain where AI is strong, the usual answer is closed systems, for example games like Go and chess, where the rules are fixed and a win or a loss is unambiguous. I think this is true but incomplete. Few product problems are closed systems, so for product teams it leads to the wrong conclusion, that AI is for tidy problems and our work is too messy for it.&lt;/p&gt;</description>
+    </item>
+    
     <item>
       <title>Small Until Proven</title>
       <link>https://filbezerianos.com/posts/2026/small-until-proven/</link>
@@ -75,7 +92,8 @@
 
 &lt;p&gt;When I discuss the reliability of an AI workflow, the point usually raised is this:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Suppose each step in an agentic workflow is right 99% of the time. In a workflow of 10 steps, the chance that everything is right drops to about 90%, and in a workflow of 50 steps it drops to about 60%. So, the &lt;em&gt;&amp;ldquo;1% error rate&amp;rdquo;&lt;/em&gt; turns into a failure rate that you can feel in production.&lt;/p&gt;</description>
+&lt;p&gt;Suppose each step in an agentic workflow is right 99% of the time. In a workflow of 10 steps, the chance that everything is right drops to about 90%, and in a workflow of 50 steps it drops to about 60%. So, the &lt;em&gt;&amp;ldquo;1% error rate&amp;rdquo;&lt;/em&gt; turns into a failure rate that you can feel in production.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
     <item>
@@ -110,7 +128,8 @@
 
 &lt;p&gt;For years I have described my approach in two sentences.&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Strategy without delivery is fiction. Delivery without strategy is just expensive activity.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;Strategy without delivery is fiction. Delivery without strategy is just expensive activity.&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;Recently I am noticing that &lt;strong&gt;the second part no longer holds as written&lt;/strong&gt;. Delivery without strategy used to be expensive, but AI made it cheap and that turned out to be worse.&lt;/p&gt;</description>
     </item>
     
@@ -126,7 +145,8 @@
 &lt;h1&gt;The Headline You Read Was Written for You&lt;/h1&gt;
 
 &lt;blockquote&gt;
-&lt;p&gt;There is a version of the news that was written for everyone. And &lt;strong&gt;there is the version that was written for you&lt;/strong&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;There is a version of the news that was written for everyone. And &lt;strong&gt;there is the version that was written for you&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;Those two things used to be the same article. A headline was a headline; well-written or poorly written, sensational or restrained, but it was the same string of words whether you were anxious or calm, conservative or progressive, a habitual news reader or someone who only catches headlines on a social feed.&lt;/p&gt;</description>
     </item>
     
@@ -145,7 +165,8 @@
 
 &lt;p&gt;There is a growing confidence in the market that AI will replace software development. The narrative is straightforward:&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;AI can generate code, therefore software development, and the teams behind it, are at risk of being replaced. This conclusion is being treated as inevitable and it is beginning to shape how organisations invest, hire and plan.&lt;/p&gt;</description>
+&lt;p&gt;AI can generate code, therefore software development, and the teams behind it, are at risk of being replaced. This conclusion is being treated as inevitable and it is beginning to shape how organisations invest, hire and plan.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
     <item>
